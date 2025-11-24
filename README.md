@@ -90,10 +90,11 @@ A binary spiking model with standard spike-based attention.
 
 ### **3. TTSA — Temporal-Aware Ternary Spiking Attention (Proposed)**
 Main contribution of the paper, featuring:
-- Temporal-aware ternary spikes  
-- Improved spiking cross-attention  
-- Higher representational capacity  
-- More stable training and improved reward  
+
+- Introducing an end-to-end multi-modal Q-learning network architecture
+- Introducing temporal-aware ternary spiking attention mechanism 
+- First vision-based multi-modal spiking RL architecture 
+ 
 
 ---
 
