@@ -3,7 +3,7 @@
 This repository contains the official implementation of the paper:
 
 **“A New Spiking Architecture for Multi-Modal Decision-Making in Autonomous Vehicles”**  
-Submitted to **AAMAS 2026 (The 25th International Conference on Autonomous Agents and Multi-Agent Systems)**.
+Accepted as an Extended Abstract at **AAMAS 2026 (The 25th International Conference on Autonomous Agents and Multi-Agent Systems)**. Preprint: [arXiv:2512.01882](https://arxiv.org/abs/2512.01882).
 
 The framework introduces a multi-modal spiking deep Q-network that integrates BEV camera representations and LiDAR-derived occupancy maps using novel spiking cross-attention mechanisms.
 
@@ -20,7 +20,6 @@ The framework introduces a multi-modal spiking deep Q-network that integrates BE
 - How to Run
 - Results
 - Citation
-- License
 
 ---
 
@@ -176,8 +175,12 @@ python train_test.py --seeds 3 --mode SSA --scenario roundabout-v0
 
 # Citation
 
-
----
-
-# License
-
+```bibtex
+@inproceedings{ghoreishee2026spiking,
+  title  = {New Spiking Architecture for Multi-Modal Decision-Making in Autonomous Vehicles},
+  author = {Ghoreishee, Aref and Mishra, Abhishek and Zhou, Lifeng and Walsh, John and Kandasamy, Nagarajan},
+  booktitle = {International Conference on Autonomous Agents and Multiagent Systems (AAMAS)},
+  note   = {Extended Abstract. arXiv:2512.01882},
+  year   = {2026}
+}
+```
